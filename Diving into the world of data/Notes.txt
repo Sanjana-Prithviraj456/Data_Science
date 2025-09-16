@@ -1,0 +1,48 @@
+Data is the piece of information arraanged in structured or unstructured manner 
+with the help of it we can predict and recommend
+data is clasified into classification and regression
+ordinal form and non ordinal form
+regression is divide into discrete data and continious data
+discrete data is always whole number and increment number and continious data takes the value within a range 
+including decimal number
+line chart for time series scatter plot 2 numerical 
+bar 1 categorical 1 numerical pie chart distrubution
+Data types : discrete, continious, ordinal and non ordinal
+
+
+central tendancy : mean,median and mode
+QQ plot will tell whether data is normally distrubuted or not
+
+we need to have minimum 30 sample  to test 
+p means probability
+0.05 is the probability
+95% confidence level should be selected so 50 50  
+types of skew : positive, negative, noskew
+
+
+t test(p)>0.05 : accept null hypothesis
+         <0.05 : reject null hypothesis that means accept alternative hypthesis
+         0.5>0.05 accept null hypothesis
+
+H0 : There is no significant difference observed in A an b
+Ha : There is a significant difference observed in A an b
+significant vl check mean
+residue is a loss
+
+Descriptive statistics is used to summarize data and include mean , median, Standard devition
+Infrential  statistics is used to make prediction/ decission making and it include hypothesis testing , annova test.
+
+hypothesis means the target value if the value meets then its null hypothesis else aternative
+one sample t test has only 1 Column
+t - test assuming unequal variance must have 2 Columns
+corelation test is used when there are 2 numerical data
+for regresssion 2 columns shouldnot have same variance
+if variance is same it is overfit
+if variance is same use heatmap chart
+
+coloumn transformer, pipline sklearn, burd pipeline
+
+Model Selection Parametic data  has fixed number of parameter
+Non Parametic data doesn't have fixed number of parameter
+for non parametic data tree based algorithm is best
+binomial distrubution : classification  uniform distrubution : fixed result

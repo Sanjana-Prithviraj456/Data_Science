@@ -1,0 +1,61 @@
+Step  01 : Import Necessary data library
+
+Step 02 : Import file by using pandas function
+
+Step 03 : Checking Data Information
+             df.info()
+
+Step 04 : Checking null values present in dataset
+             df.isnull().sum().plot(kind='bar')
+
+Step 05 : Segregating Categorical and Numerical Columns
+          Categorical_col = df.select_dtypes(include='object')
+          Numerical_col = df.select_dtypes(exclude='object')
+
+Step 06 : Use simple imputer technique or fill na function to impute values in dataset
+          Note :
+           1. if dataset is skew use median as imputation strategy
+              if categorical Columns: Mode technique
+           2. if dataset is non skew use mean as imputation strategy
+..................................................................................
+EDA : 1. Univarite Analysis 2. Bi variate Analysis
+...................................................................................
+Step 07 : Use Imbalance Technique : use when classification problem and
+           when there is imbalance value in target Columns
+            not applicable for regression problem
+
+            regression : numerical and classification : categorical
+         1. OverSampling : SMOTE,SMOTEN,SMOTENC
+         2. UnderSampling: ClusterCentroid, AllKNN
+             classification : categorical yes/no, regression : numerical
+
+Step 08: Split data into X and Y
+
+Step 09 : Split data into X_train,Y_train, X_test and Y_test 
+          and also use label encoder  convert categorical to numerical
+
+Step 10: Use Scaling technique : MinMax Scaler, Standard Scaler, Roboust Scaler
+ 
+Step 11 : Model Building
+
+Step 12 : Use pickle file and ready for deployment
+
+
+simple Imputer syntax : from sklearn.impute import simpleimputer
+                         sc = simpleimputer(strategy= 'median') or si = simpleimputer(strategy= 'most_frequent')
+                         for i in Numerical_col.Columns:         for i in Categorical_col.Columns:
+                         df[i]= sc.fit_transform(df[[i]])        df[i]= si.fit_transform (df[[i]])
+
+E.D.A : from collections import ordereddict
+
+Label Encoder : from sklearn.preprocessing import labelencoder
+
+split data to x and y : x = df.drop(Columns['target_column'])
+                        y = df['target_column']
+
+split data to train and test : from sklearn.Model_selection import train_test_split
+                              
+
+handling data to balance : from imblearn.over_sampling import SMOTE
+                           
+Scaling technique: from sklearn.preprocessing import roboust_scaler
